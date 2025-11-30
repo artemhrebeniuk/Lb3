@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №3 – Генерація таблиці</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Лабораторна робота №3 – DOM та JavaScript</h1>
+
+    <div class="controls">
+        <label for="intervalInput">
+            Інтервал між рядками (мс):
+        </label>
+        <input id="intervalInput" type="number" min="200" step="100" value="1000">
+        <button id="startBtn">Старт</button>
+        <button id="stopBtn" disabled>Стоп</button>
+    </div>
+
+    <table id="dataTable">
+        <thead>
+            <tr class="header-row">
+                <th>#</th>
+                <th>Випадкове число</th>
+                <th>Випадкове слово</th>
+                <th>Час генерації</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Сюди скрипт буде додавати рядки -->
+        </tbody>
+    </table>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
